@@ -16,7 +16,7 @@ Right now I'm deep in LLM agent architecture and RAG pipelines. I want to unders
 
 ---
 
-I'm looking for an AI/ML internship. Not to add a line to a resume — to work on something real, with people who care about what they're building, and to be genuinely useful from the first week.
+I'm looking for an AI/ML career. Not to add a line to a resume — to work on something real, with people who care about what they're building, and to be genuinely useful from the first week.
 
 If that sounds like your team, I'd like to talk.
 
