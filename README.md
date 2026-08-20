@@ -1,4 +1,4 @@
-I'm Bhrahmit — a CS student from Gujarat, India, somewhere in my third year, building AI systems that actually do something.
+I'm Bhrahmit — a CS student from Gujarat, India, somewhere in my fourth year, building AI systems that actually do something.
 
 I didn't get here through a clean learning path. I got here by picking projects that were a little too ambitious, getting stuck, refusing to simplify the problem, and eventually figuring it out. Most of what I know has that kind of origin story.
 
